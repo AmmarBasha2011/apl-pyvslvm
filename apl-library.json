@@ -1,0 +1,20 @@
+{
+  "name": "pyvslvm",
+  "package": "libvslvm-python",
+  "version": "1.0.0",
+  "title": "مكتبة pyvslvm للغة APL",
+  "description": "مكتبة pyvslvm للغة APL. كلمات عربية للغة APL تلف حزمة pyvslvm.",
+  "entry": "pyvslvm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libvslvm-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyvslvm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyvslvm"
+}
