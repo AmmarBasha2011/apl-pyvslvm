@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة pyvslvm للغة APL
 
 مكتبة pyvslvm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyvslvm`.
